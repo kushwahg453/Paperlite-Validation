@@ -17,14 +17,11 @@ It allows users to validate documents/papers efficiently in a user-friendly inte
 ## Project Preview / Output
 You can see the project output below:
 
-![Project Screenshot](screenshot.png)  
-*Replace `screenshot.png` with your actual screenshot file name.*
+You have a live version hosted (GitHub Pages / Netlify / Vercel), you can add:
 
-Or, if you have a live version hosted (GitHub Pages / Netlify / Vercel), you can add:
-
-[View Live Demo](https://your-live-demo-link.com)
+[View Live Demo](file:///D:/My%20VSCodes/miniproject/index.html)
 
 ## Installation / Usage
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/your-username/paperlite-validation-system.git
+   git clone https://github.com/kushwahg453/paperlite-validation-system.git
