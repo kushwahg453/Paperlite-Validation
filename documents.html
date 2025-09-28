@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Upload Documents - Paperlite Validation</title>
+    <link rel="stylesheet" href="documentstyle.css">
+</head>
+<body>
+    <div class="upload-container">
+        <div class="upload-box">
+            <h2 style="font-size: 30px;">Upload Your Scholarship Documents</h2>
+            <p>Learn about the process below:</p>
+            <ul>
+                <li style="font-size: 20px;">The uploaded documents should be in <strong>PDF format</strong> with a file size between <strong>500KB and 1MB</strong>.</li>
+                <li style="font-size: 20px;">Images should be in <strong>JPG, PNG</strong>, or similar formats, with a file size of <strong>max 500KB</strong>.</li>
+                <li style="font-size: 20px;">You can upload multiple documents by clicking the "+" icon.</li>
+            </ul>
+
+            <form id="uploadForm" onsubmit="return validateForm()">
+                <div class="file-upload-section" id="file-upload-section">
+                    <div class="upload-item" id="file-upload-1">
+                        <input type="file" class="file-input" name="documents[]" id="file1" accept=".pdf,image/*" onchange="displayFileName(1)" required>
+                        <div class="upload-buttons">
+                            <span class="plus-icon" onclick="addFile()">+</span>
+                            <button type="button" class="upload-btn" onclick="document.getElementById('file1').click()" style="font-size: 15px;">Upload</button>
+                        </div>
+                        <div id="file-name-1" class="file-name"></div> <!-- Placeholder for file name and type -->
+                    </div>
+                </div>
+            
+                <div class="input-group">
+                    <button type="submit" class="btn" style="font-size: 20px;">Submit Documents</button>
+                </div>
+            </form>
+            
+        </div>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>

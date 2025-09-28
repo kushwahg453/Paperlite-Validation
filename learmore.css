@@ -1,0 +1,115 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: rgb(249, 250, 251);
+    min-height: 100vh;
+    padding: 4rem 1rem;
+    line-height: 1.5;
+}
+
+/* Container styles */
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Title styles */
+.title {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 2rem;
+}
+
+.highlight {
+    color: #2563eb;
+}
+
+/* Steps container */
+.steps-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    margin-top: 4rem;
+    padding: 0 1rem;
+}
+
+/* Step card styles */
+.step-card {
+    background-color: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: box-shadow 0.3s ease;
+    max-width: 24rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.step-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.icon {
+    color: #2563eb;
+    margin-bottom: 2rem;
+}
+
+.step-card h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+}
+
+.step-card p {
+    color: #4b5563;
+}
+
+/* Connector styles */
+.connector {
+    display: none;
+    width: 6rem;
+    border-top: 2px dashed #d1d5db;
+}
+
+/* Register button styles */
+.register-button {
+    display: block;
+    margin: 3rem auto 0;
+    background-color: #3b82f6;
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.register-button:hover {
+    background-color: #2563eb;
+}
+
+/* Media queries for responsive design */
+@media (min-width: 768px) {
+    .steps-container {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .connector {
+        display: block;
+        align-self: center;
+    }
+}

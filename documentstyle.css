@@ -1,0 +1,145 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1000px;
+    overflow: hidden;
+}
+
+.upload-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 700px;
+    background-color: #121212;
+}
+
+.upload-box {
+    background-color: #1f1f1f;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+p {
+    color: #d3d3d3;
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    color: #d3d3d3;
+}
+
+ul li {
+    margin-bottom: 25px;
+}
+/* File upload section */
+.file-upload-section {
+    max-height: 300px; /* Set a fixed height for the scrollable area */
+    overflow-y: auto; /* Enable vertical scrolling */
+    padding-right: 10px; /* Add some padding to the right to prevent the scrollbar from overlapping the content */
+    margin-bottom: 15px;
+}
+
+.upload-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.upload-item .file-input {
+    width: 70%;
+    padding: 20px;
+    font-size: 25px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.upload-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plus-icon {
+    font-size: 40px;
+    cursor: pointer;
+    color: #4CAF50;
+}
+
+.upload-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.upload-btn:hover {
+    background-color: #45a049;
+}
+.file-name {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #4CAF50;
+    text-align: left;
+    font-weight: bold;
+}
+
+
+/* Submit button */
+.input-group .btn {
+    background-color: #4CAF50;
+    color: rgb(234, 216, 216);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.input-group .btn:hover {
+    background-color: #45a049;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+input[type="file"]:valid {
+    background-color: #4CAF50;
+}
+
+@media (max-width: 768px) {
+    .upload-box {
+        width: 90%;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sign Up - Paperlite Validation</title>
+    <link rel="stylesheet" href="loginstyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2 style="font-size: 35px;">Sign Up</h2>
+            <form action="signup.php" method="post" id="signupForm" onsubmit="return validateSignupForm()">
+                <div class="input-group">
+                    <label for="email" style="font-size: 20px;"><i class="fas fa-user" style="padding-right: 10px;"></i>Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="input-group">
+                    <label for="username" style="font-size: 20px;"><i class="fas fa-user" style="padding-right: 10px;"></i>Username</label>
+                    <input type="text" id="username" name="username" placeholder="Choose a username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password" style="font-size: 20px;"><i class="fas fa-lock" style="padding-right: 10px;"></i>Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a password" required>
+                </div>
+                <div class="input-group">
+                    <button type="submit" class="btn">Sign Up</button>
+                </div>
+                <div class="icons" style="font-size: 30px;">
+                    <a href="" style="color: aliceblue;"><i class="fab fa-google"></i></a>
+                    <a href="" style="color: aliceblue;"><i class="fab fa-twitter"></i></a>
+                    <a href="" style="color: aliceblue;"><i class="fab fa-github"></i></a>
+                    <a href="" style="color: aliceblue;"><i class="fab fa-facebook"></i></a>
+
+                </div>
+                <p class="auth-link">Already have an account? <a href="login.html">Login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

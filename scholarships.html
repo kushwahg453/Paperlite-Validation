@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholarships</title>
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="scholarship.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+            <span>Scholarships Portal</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#" class="active">Scholarships</a>
+            <a href="contactus.html">Contact</a>
+        </div>
+        <a href="login.html"><button class="login-btn">Login</button></a>
+    </div>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <h1>Find Your Scholarship</h1>
+        <div class="search-box">
+            <input type="text" placeholder="Search scholarships..." id="searchInput">
+            <button class="search-btn" id="searchButton">Search</button>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <div class="main-content">
+        <!-- Filters Sidebar -->
+        <div class="filters-sidebar">
+            <div class="filters-header">
+                <h2>Filters</h2>
+                <button id="clearFilters">Clear Filters</button>
+            </div>
+            <div class="filter-section">
+                <h3>Category</h3>
+                <div class="filter-option">
+                    <input type="checkbox" id="btech" value="B.Tech">
+                    <label for="btech">B.Tech</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="mtech" value="M.Tech">
+                    <label for="mtech">M.Tech</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="mba" value="MBA">
+                    <label for="mba">MBA</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="bca" value="BCA">
+                    <label for="bca">BCA</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="mca" value="MCA">
+                    <label for="mca">MCA</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="postgraduate" value="Postgraduate">
+                    <label for="postgraduate">Postgraduate</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="phd" value="PhD">
+                    <label for="phd">PhD</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="neet" value="NEET">
+                    <label for="neet">NEET</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scholarships Grid -->
+        <div class="scholarships-grid"></div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination"></div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="https://www.facebook.com/">Facebook</a></li>
+                    <li><a href="https://x.com/?lang=en">Twitter</a></li>
+                    <li><a href="https://www.instagram.com/">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Scholarships Portal. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
